@@ -1,5 +1,7 @@
 # Data Structures
 
+List of data structures investigated or to be investigates
+- min-priority queue (impl using binary min-heap, fibonacci heap, linear array)
 ## Disjoint Set
 
 ### What is it
